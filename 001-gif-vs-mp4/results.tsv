@@ -1,0 +1,13 @@
+clip	format	settings	bytes	ssim
+scroll	GIF	15 fps, 1728 px	10263690	0.975446
+scroll	GIF	10 fps, 960 px	3518110	0.969863
+scroll	WebP	15 fps, 1728 px, q75	4626238	0.932726
+scroll	MP4 H.264	30 fps, 1728 px, crf 23	1421257	0.982827
+scroll	MP4 HEVC	30 fps, 1728 px, crf 28	979675	0.982171
+scroll	MP4 AV1	30 fps, 1728 px, crf 35	828818	0.984568
+text	GIF	15 fps, 1728 px	3713656	0.988719
+text	GIF	10 fps, 960 px	1269580	0.980360
+text	WebP	15 fps, 1728 px, q75	1103468	0.980500
+text	MP4 H.264	30 fps, 1728 px, crf 23	395092	0.994503
+text	MP4 HEVC	30 fps, 1728 px, crf 28	256055	0.993262
+text	MP4 AV1	30 fps, 1728 px, crf 35	418936	0.995886
